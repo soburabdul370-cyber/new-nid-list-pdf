@@ -1,0 +1,14 @@
+{
+  "siteName": "MOMIN PDF SEARCH",
+  "siteSubtitle": "AI Powered PDF Information System",
+  "maxUploadSizeMb": 1024,
+  "chunkSizeMb": 2,
+  "allowPublicSearch": true,
+  "allowRestrictedPublicMetadata": false,
+  "requireLoginForDownloads": true,
+  "defaultLanguage": "bn",
+  "aiVerificationEnabled": true,
+  "retentionDays": 90,
+  "rateLimitPerMinute": 60,
+  "updatedAt": "2026-12-20T15:51:10.286Z"
+}

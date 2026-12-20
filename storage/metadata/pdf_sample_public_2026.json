@@ -1,0 +1,27 @@
+{
+  "id": "pdf_sample_public_2026",
+  "title": "Public Institutional Directory 2026 (Sample Archive)",
+  "fileName": "Public_Directory_2026.pdf",
+  "sizeBytes": 26128,
+  "sizeFormatted": "25.52 KB",
+  "pageCount": 3,
+  "recordCount": 26,
+  "uniqueRecordCount": 25,
+  "duplicateCount": 1,
+  "visibility": "public",
+  "status": "completed",
+  "progress": 100,
+  "uploadedAt": "2026-12-20T15:51:10.402Z",
+  "uploadedBy": "system-sample",
+  "checksumSha256": "c2164f7cdcf6314dff81bb18ddadb0c612215a49513e7027dfaeb08c5e46ed0b",
+  "description": "Non-PII sample public office and institutional directory PDF pre-indexed to demonstrate live PDF text extraction, Bangla/English search, automatic geographic detection, duplicate flagging, and spelling variant verification.",
+  "sampleNotice": "Sample non-PII public archive. Upload your own PDF from the Admin Panel to index real documents.",
+  "geoSummary": {
+    "districts": 5,
+    "upazilas": 13,
+    "unions": 22,
+    "villages": 24,
+    "variantsPending": 1
+  },
+  "processedAt": "2026-12-20T15:51:12.457Z"
+}

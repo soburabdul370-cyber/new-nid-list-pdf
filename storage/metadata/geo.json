@@ -1,0 +1,410 @@
+{
+  "districts": [
+    {
+      "name": "ঠাকুরগাঁও",
+      "count": 2,
+      "verified": true,
+      "upazilas": [
+        {
+          "name": "ঠাকুরগাঁও সদর",
+          "count": 1,
+          "verified": true,
+          "unions": [
+            {
+              "name": "রহিমানপুর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "রহিমানপুর",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "বালিয়াডাঙ্গী",
+          "count": 1,
+          "verified": true,
+          "unions": [
+            {
+              "name": "আমজানখোর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "আমজানখোর",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "দিনাজপুর",
+      "count": 2,
+      "verified": true,
+      "upazilas": [
+        {
+          "name": "দিনাজপুর সদর",
+          "count": 1,
+          "verified": true,
+          "unions": [
+            {
+              "name": "চেহেলগাজী",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "গোপালগঞ্জ",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "বীরগঞ্জ",
+          "count": 1,
+          "verified": true,
+          "unions": [
+            {
+              "name": "সুজালপুর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "মরিচা",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "নীলফামারী",
+      "count": 2,
+      "verified": true,
+      "upazilas": [
+        {
+          "name": "নীলফামারী সদর",
+          "count": 1,
+          "verified": true,
+          "unions": [
+            {
+              "name": "ইটাখোলা",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "কানিয়ালখাতা",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "সৈয়দপুর",
+          "count": 1,
+          "verified": true,
+          "unions": [
+            {
+              "name": "কাশিরাম বেলপুকুর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "বেলপুকুর",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "পঞ্চগড়",
+      "count": 18,
+      "verified": true,
+      "upazilas": [
+        {
+          "name": "আটোয়ারী",
+          "count": 2,
+          "verified": true,
+          "unions": [
+            {
+              "name": "তোড়িয়া",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "দামোর",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "মির্জাপুর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "মির্জাপুর",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "তেতুলিয়া",
+          "count": 1,
+          "verified": false,
+          "unions": [
+            {
+              "name": "তিরনইহাট",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "শালবাহান",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "তেঁতুলিয়া",
+          "count": 2,
+          "verified": false,
+          "unions": [
+            {
+              "name": "তেঁতুলিয়া সদর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "তেঁতুলিয়া বাজার",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "বাংলাবান্ধা",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "বাংলাবান্ধা",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "দেবীগঞ্জ",
+          "count": 3,
+          "verified": true,
+          "unions": [
+            {
+              "name": "চিলাহাটি",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "ভাউলাগঞ্জ",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "দেবীগঞ্জ সদর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "দেবীগঞ্জ বাজার",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "সুন্দরদিঘী",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "বালাপাড়া",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "পঞ্চগড় সদর",
+          "count": 6,
+          "verified": true,
+          "unions": [
+            {
+              "name": "কামাত কাজলদিঘী",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "কুচিয়ামোড়",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "চাকলাহাট",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "রত্নীবাড়ি",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "পঞ্চগড় পৌরসভা",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "ধাক্কামারা",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "হাড়িভাসা",
+              "count": 3,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "ঘাগড়া",
+                  "count": 1,
+                  "verified": true
+                },
+                {
+                  "name": "হাড়িভাসা বাজার",
+                  "count": 2,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "বোদা",
+          "count": 4,
+          "verified": true,
+          "unions": [
+            {
+              "name": "পাঁচপীর",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "বাকপুর",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "বোদা সদর",
+              "count": 2,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "বড়বিলা",
+                  "count": 1,
+                  "verified": true
+                },
+                {
+                  "name": "বরবিলা",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            },
+            {
+              "name": "ময়দানদিঘী",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "ময়দানদিঘী",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "রংপুর",
+      "count": 1,
+      "verified": true,
+      "upazilas": [
+        {
+          "name": "রংপুর সদর",
+          "count": 1,
+          "verified": true,
+          "unions": [
+            {
+              "name": "সদ্যপুস্কুরিণী",
+              "count": 1,
+              "verified": true,
+              "villages": [
+                {
+                  "name": "পালিচড়া",
+                  "count": 1,
+                  "verified": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "districts": 5,
+    "upazilas": 13,
+    "unions": 22,
+    "villages": 24
+  }
+}

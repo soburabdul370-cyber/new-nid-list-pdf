@@ -1,0 +1,3338 @@
+{
+  "pdfId": "pdf_sample_public_2026",
+  "updatedAt": "2026-12-20T15:51:12.456Z",
+  "records": [
+    {
+      "id": "pdf_sample_public_2026_p1_l1",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 1,
+      "refCode": "P1-L1",
+      "primaryName": "MOMIN PDF SEARCH — Sample Public Institutional Directory (Non-PII Archiv",
+      "recordType": "Directory Record",
+      "rawText": "MOMIN PDF SEARCH — Sample Public Institutional Directory (Non-PII Archive)",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l2",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 2,
+      "refCode": "PUB-1001",
+      "primaryName": "পঞ্চগড় সদর উপজেলা পরিষদ কার্যালয়",
+      "primaryNameEn": "Panchagarh Sadar Upazila Office",
+      "recordType": "Public Office",
+      "guardianOrOrg": "Public Office",
+      "district": "পঞ্চগড়",
+      "upazila": "পঞ্চগড় সদর",
+      "union": "হাড়িভাসা",
+      "village": "হাড়িভাসা বাজার",
+      "rawText": "আইডি: PUB-1001 | নাম: পঞ্চগড় সদর উপজেলা পরিষদ কার্যালয় | NameEn: Panchagarh Sadar Upazila Office | ধরন: Public Office | জেলা: পঞ্চগড় | উপজেলা: পঞ্চগড় সদর | ইউনিয়ন: হাড়িভাসা | গ্রাম: হাড়িভাসা বাজার",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l3",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 3,
+      "refCode": "PUB-1002",
+      "primaryName": "হাড়িভাসা ইউনিয়ন তথ্য ও সেবা কেন্দ্র",
+      "primaryNameEn": "Haribhasa Union Digital Center",
+      "recordType": "Service Center",
+      "guardianOrOrg": "Service Center",
+      "district": "পঞ্চগড়",
+      "upazila": "পঞ্চগড় সদর",
+      "union": "হাড়িভাসা",
+      "village": "ঘাগড়া",
+      "rawText": "আইডি: PUB-1002 | নাম: হাড়িভাসা ইউনিয়ন তথ্য ও সেবা কেন্দ্র | NameEn: Haribhasa Union Digital Center | ধরন: Service Center | জেলা: পঞ্চগড় | উপজেলা: পঞ্চগড় সদর | ইউনিয়ন: হাড়িভাসা | গ্রাম: ঘাগড়া",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l4",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 4,
+      "refCode": "PUB-1003",
+      "primaryName": "পঞ্চগড় সরকারি উচ্চ বিদ্যালয় গ্রন্থাগার",
+      "primaryNameEn": "Panchagarh Govt High School Library",
+      "recordType": "Education",
+      "guardianOrOrg": "Education",
+      "district": "পঞ্চগড়",
+      "upazila": "পঞ্চগড় সদর",
+      "union": "পঞ্চগড় পৌরসভা",
+      "village": "ধাক্কামারা",
+      "rawText": "আইডি: PUB-1003 | নাম: পঞ্চগড় সরকারি উচ্চ বিদ্যালয় গ্রন্থাগার | NameEn: Panchagarh Govt High School Library | ধরন: Education | জেলা: পঞ্চগড় | উপজেলা: পঞ্চগড় সদর | ইউনিয়ন: পঞ্চগড় পৌরসভা | গ্রাম: ধাক্কামারা",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l5",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 5,
+      "refCode": "PUB-1004",
+      "primaryName": "কামাত কাজলদিঘী কমিউনিটি ক্লিনিক",
+      "primaryNameEn": "Kamat Kajoldighi Community Clinic",
+      "recordType": "Health Center",
+      "guardianOrOrg": "Health Center",
+      "district": "পঞ্চগড়",
+      "upazila": "পঞ্চগড় সদর",
+      "union": "কামাত কাজলদিঘী",
+      "village": "কুচিয়ামোড়",
+      "rawText": "আইডি: PUB-1004 | নাম: কামাত কাজলদিঘী কমিউনিটি ক্লিনিক | NameEn: Kamat Kajoldighi Community Clinic | ধরন: Health Center | জেলা: পঞ্চগড় | উপজেলা: পঞ্চগড় সদর | ইউনিয়ন: কামাত কাজলদিঘী | গ্রাম: কুচিয়ামোড়",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l6",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 6,
+      "refCode": "PUB-1005",
+      "primaryName": "চাকলাহাট কৃষি তথ্য কেন্দ্র",
+      "primaryNameEn": "Chaklahat Agriculture Info Center",
+      "recordType": "Agriculture",
+      "guardianOrOrg": "Agriculture",
+      "district": "পঞ্চগড়",
+      "upazila": "পঞ্চগড় সদর",
+      "union": "চাকলাহাট",
+      "village": "রত্নীবাড়ি",
+      "rawText": "আইডি: PUB-1005 | নাম: চাকলাহাট কৃষি তথ্য কেন্দ্র | NameEn: Chaklahat Agriculture Info Center | ধরন: Agriculture | জেলা: পঞ্চগড় | উপজেলা: পঞ্চগড় সদর | ইউনিয়ন: চাকলাহাট | গ্রাম: রত্নীবাড়ি",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l7",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 7,
+      "refCode": "PUB-1006",
+      "primaryName": "বোদা উপজেলা স্বাস্থ্য কমপ্লেক্স",
+      "primaryNameEn": "Boda Upazila Health Complex",
+      "recordType": "Health Center",
+      "guardianOrOrg": "Health Center",
+      "district": "পঞ্চগড়",
+      "upazila": "বোদা",
+      "union": "বোদা সদর",
+      "village": "বড়বিলা",
+      "rawText": "আইডি: PUB-1006 | নাম: বোদা উপজেলা স্বাস্থ্য কমপ্লেক্স | NameEn: Boda Upazila Health Complex | ধরন: Health Center | জেলা: পঞ্চগড় | উপজেলা: বোদা | ইউনিয়ন: বোদা সদর | গ্রাম: বড়বিলা",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l8",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 8,
+      "refCode": "PUB-1007",
+      "primaryName": "বড়বিলা মাধ্যমিক বিদ্যালয়",
+      "primaryNameEn": "Borobila High School",
+      "recordType": "Education",
+      "guardianOrOrg": "Education",
+      "district": "পঞ্চগড়",
+      "upazila": "বোদা",
+      "union": "বোদা সদর",
+      "village": "বরবিলা",
+      "rawText": "আইডি: PUB-1007 | নাম: বড়বিলা মাধ্যমিক বিদ্যালয় | NameEn: Borobila High School | ধরন: Education | জেলা: পঞ্চগড় | উপজেলা: বোদা | ইউনিয়ন: বোদা সদর | গ্রাম: বরবিলা",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l9",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 9,
+      "refCode": "PUB-1008",
+      "primaryName": "ময়দানদিঘী ইউনিয়ন পরিষদ কার্যালয়",
+      "primaryNameEn": "Moydandighi Union Parishad",
+      "recordType": "Public Office",
+      "guardianOrOrg": "Public Office",
+      "district": "পঞ্চগড়",
+      "upazila": "বোদা",
+      "union": "ময়দানদিঘী",
+      "village": "ময়দানদিঘী",
+      "rawText": "আইডি: PUB-1008 | নাম: ময়দানদিঘী ইউনিয়ন পরিষদ কার্যালয় | NameEn: Moydandighi Union Parishad | ধরন: Public Office | জেলা: পঞ্চগড় | উপজেলা: বোদা | ইউনিয়ন: ময়দানদিঘী | গ্রাম: ময়দানদিঘী",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l10",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 10,
+      "refCode": "PUB-1009",
+      "primaryName": "পাঁচপীর কমিউনিটি পাঠাগার",
+      "primaryNameEn": "Pachpir Community Library",
+      "recordType": "Education",
+      "guardianOrOrg": "Education",
+      "district": "পঞ্চগড়",
+      "upazila": "বোদা",
+      "union": "পাঁচপীর",
+      "village": "বাকপুর",
+      "rawText": "আইডি: PUB-1009 | নাম: পাঁচপীর কমিউনিটি পাঠাগার | NameEn: Pachpir Community Library | ধরন: Education | জেলা: পঞ্চগড় | উপজেলা: বোদা | ইউনিয়ন: পাঁচপীর | গ্রাম: বাকপুর",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p1_l11",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 1,
+      "lineNumber": 11,
+      "refCode": "PUB-1010",
+      "primaryName": "তেঁতুলিয়া পর্যটন তথ্য কেন্দ্র",
+      "primaryNameEn": "Tetulia Tourist Info Center",
+      "recordType": "Public Office",
+      "guardianOrOrg": "Public Office",
+      "district": "পঞ্চগড়",
+      "upazila": "তেঁতুলিয়া",
+      "union": "তেঁতুলিয়া সদর",
+      "village": "তেঁতুলিয়া বাজার",
+      "rawText": "আইডি: PUB-1010 | নাম: তেঁতুলিয়া পর্যটন তথ্য কেন্দ্র | NameEn: Tetulia Tourist Info Center | ধরন: Public Office | জেলা: পঞ্চগড় | উপজেলা: তেঁতুলিয়া | ইউনিয়ন: তেঁতুলিয়া সদর | গ্রাম: তেঁতুলিয়া বাজার",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l1",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 1,
+      "refCode": "PUB-1011",
+      "primaryName": "বাংলাবান্ধা স্থলবন্দর সহায়তা ডেস্ক",
+      "primaryNameEn": "Banglabandha Land Port Help Desk",
+      "recordType": "Service Center",
+      "guardianOrOrg": "Service Center",
+      "district": "পঞ্চগড়",
+      "upazila": "তেঁতুলিয়া",
+      "union": "বাংলাবান্ধা",
+      "village": "বাংলাবান্ধা",
+      "rawText": "আইডি: PUB-1011 | নাম: বাংলাবান্ধা স্থলবন্দর সহায়তা ডেস্ক | NameEn: Banglabandha Land Port Help Desk | ধরন: Service Center | জেলা: পঞ্চগড় | উপজেলা: তেঁতুলিয়া | ইউনিয়ন: বাংলাবান্ধা | গ্রাম: বাংলাবান্ধা",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l2",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 2,
+      "refCode": "PUB-1012",
+      "primaryName": "তিরনইহাট ইউনিয়ন ডিজিটাল সেন্টার",
+      "primaryNameEn": "Tirnoihat Union Digital Center",
+      "recordType": "Service Center",
+      "guardianOrOrg": "Service Center",
+      "district": "পঞ্চগড়",
+      "upazila": "তেতুলিয়া",
+      "union": "তিরনইহাট",
+      "village": "শালবাহান",
+      "rawText": "আইডি: PUB-1012 | নাম: তিরনইহাট ইউনিয়ন ডিজিটাল সেন্টার | NameEn: Tirnoihat Union Digital Center | ধরন: Service Center | জেলা: পঞ্চগড় | উপজেলা: তেতুলিয়া | ইউনিয়ন: তিরনইহাট | গ্রাম: শালবাহান",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l3",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 3,
+      "refCode": "PUB-1013",
+      "primaryName": "দেবীগঞ্জ উপজেলা কৃষি অফিস",
+      "primaryNameEn": "Debiganj Upazila Agriculture Office",
+      "recordType": "Agriculture",
+      "guardianOrOrg": "Agriculture",
+      "district": "পঞ্চগড়",
+      "upazila": "দেবীগঞ্জ",
+      "union": "দেবীগঞ্জ সদর",
+      "village": "দেবীগঞ্জ বাজার",
+      "rawText": "আইডি: PUB-1013 | নাম: দেবীগঞ্জ উপজেলা কৃষি অফিস | NameEn: Debiganj Upazila Agriculture Office | ধরন: Agriculture | জেলা: পঞ্চগড় | উপজেলা: দেবীগঞ্জ | ইউনিয়ন: দেবীগঞ্জ সদর | গ্রাম: দেবীগঞ্জ বাজার",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l4",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 4,
+      "refCode": "PUB-1014",
+      "primaryName": "সুন্দরদিঘী কমিউনিটি ক্লিনিক",
+      "primaryNameEn": "Sundardighi Community Clinic",
+      "recordType": "Health Center",
+      "guardianOrOrg": "Health Center",
+      "district": "পঞ্চগড়",
+      "upazila": "দেবীগঞ্জ",
+      "union": "সুন্দরদিঘী",
+      "village": "বালাপাড়া",
+      "rawText": "আইডি: PUB-1014 | নাম: সুন্দরদিঘী কমিউনিটি ক্লিনিক | NameEn: Sundardighi Community Clinic | ধরন: Health Center | জেলা: পঞ্চগড় | উপজেলা: দেবীগঞ্জ | ইউনিয়ন: সুন্দরদিঘী | গ্রাম: বালাপাড়া",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l5",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 5,
+      "refCode": "PUB-1015",
+      "primaryName": "চিলাহাটি সরকারি প্রাথমিক বিদ্যালয়",
+      "primaryNameEn": "Chilahati Primary School",
+      "recordType": "Education",
+      "guardianOrOrg": "Education",
+      "district": "পঞ্চগড়",
+      "upazila": "দেবীগঞ্জ",
+      "union": "চিলাহাটি",
+      "village": "ভাউলাগঞ্জ",
+      "rawText": "আইডি: PUB-1015 | নাম: চিলাহাটি সরকারি প্রাথমিক বিদ্যালয় | NameEn: Chilahati Primary School | ধরন: Education | জেলা: পঞ্চগড় | উপজেলা: দেবীগঞ্জ | ইউনিয়ন: চিলাহাটি | গ্রাম: ভাউলাগঞ্জ",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l6",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 6,
+      "refCode": "PUB-1016",
+      "primaryName": "আটোয়ারী উপজেলা পরিষদ পাঠাগার",
+      "primaryNameEn": "Atwari Upazila Library",
+      "recordType": "Education",
+      "guardianOrOrg": "Education",
+      "district": "পঞ্চগড়",
+      "upazila": "আটোয়ারী",
+      "union": "মির্জাপুর",
+      "village": "মির্জাপুর",
+      "rawText": "আইডি: PUB-1016 | নাম: আটোয়ারী উপজেলা পরিষদ পাঠাগার | NameEn: Atwari Upazila Library | ধরন: Education | জেলা: পঞ্চগড় | উপজেলা: আটোয়ারী | ইউনিয়ন: মির্জাপুর | গ্রাম: মির্জাপুর",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l7",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 7,
+      "refCode": "PUB-1017",
+      "primaryName": "তোড়িয়া ইউনিয়ন স্বাস্থ্য কেন্দ্র",
+      "primaryNameEn": "Toria Union Health Center",
+      "recordType": "Health Center",
+      "guardianOrOrg": "Health Center",
+      "district": "পঞ্চগড়",
+      "upazila": "আটোয়ারী",
+      "union": "তোড়িয়া",
+      "village": "দামোর",
+      "rawText": "আইডি: PUB-1017 | নাম: তোড়িয়া ইউনিয়ন স্বাস্থ্য কেন্দ্র | NameEn: Toria Union Health Center | ধরন: Health Center | জেলা: পঞ্চগড় | উপজেলা: আটোয়ারী | ইউনিয়ন: তোড়িয়া | গ্রাম: দামোর",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l8",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 8,
+      "refCode": "PUB-1018",
+      "primaryName": "পঞ্চগড় সদর উপজেলা পরিষদ কার্যালয়",
+      "primaryNameEn": "Panchagarh Sadar Upazila Office",
+      "recordType": "Public Office",
+      "guardianOrOrg": "Public Office",
+      "district": "পঞ্চগড়",
+      "upazila": "পঞ্চগড় সদর",
+      "union": "হাড়িভাসা",
+      "village": "হাড়িভাসা বাজার",
+      "rawText": "আইডি: PUB-1018 | নাম: পঞ্চগড় সদর উপজেলা পরিষদ কার্যালয় | NameEn: Panchagarh Sadar Upazila Office | ধরন: Public Office | জেলা: পঞ্চগড় | উপজেলা: পঞ্চগড় সদর | ইউনিয়ন: হাড়িভাসা | গ্রাম: হাড়িভাসা বাজার",
+      "verificationStatus": "duplicate_flagged",
+      "visibility": "public",
+      "isDuplicate": true
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l9",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 9,
+      "refCode": "PUB-1019",
+      "primaryName": "ঠাকুরগাঁও জেলা তথ্য অফিস",
+      "primaryNameEn": "Thakurgaon District Info Office",
+      "recordType": "Public Office",
+      "guardianOrOrg": "Public Office",
+      "district": "ঠাকুরগাঁও",
+      "upazila": "ঠাকুরগাঁও সদর",
+      "union": "রহিমানপুর",
+      "village": "রহিমানপুর",
+      "rawText": "আইডি: PUB-1019 | নাম: ঠাকুরগাঁও জেলা তথ্য অফিস | NameEn: Thakurgaon District Info Office | ধরন: Public Office | জেলা: ঠাকুরগাঁও | উপজেলা: ঠাকুরগাঁও সদর | ইউনিয়ন: রহিমানপুর | গ্রাম: রহিমানপুর",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p2_l10",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 2,
+      "lineNumber": 10,
+      "refCode": "PUB-1020",
+      "primaryName": "বালিয়াডাঙ্গী কৃষি সহায়তা কেন্দ্র",
+      "primaryNameEn": "Baliadangi Agriculture Help Center",
+      "recordType": "Agriculture",
+      "guardianOrOrg": "Agriculture",
+      "district": "ঠাকুরগাঁও",
+      "upazila": "বালিয়াডাঙ্গী",
+      "union": "আমজানখোর",
+      "village": "আমজানখোর",
+      "rawText": "আইডি: PUB-1020 | নাম: বালিয়াডাঙ্গী কৃষি সহায়তা কেন্দ্র | NameEn: Baliadangi Agriculture Help Center | ধরন: Agriculture | জেলা: ঠাকুরগাঁও | উপজেলা: বালিয়াডাঙ্গী | ইউনিয়ন: আমজানখোর | গ্রাম: আমজানখোর",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p3_l1",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 3,
+      "lineNumber": 1,
+      "refCode": "PUB-1021",
+      "primaryName": "দিনাজপুর কেন্দ্রীয় পাঠাগার",
+      "primaryNameEn": "Dinajpur Central Library",
+      "recordType": "Education",
+      "guardianOrOrg": "Education",
+      "district": "দিনাজপুর",
+      "upazila": "দিনাজপুর সদর",
+      "union": "চেহেলগাজী",
+      "village": "গোপালগঞ্জ",
+      "rawText": "আইডি: PUB-1021 | নাম: দিনাজপুর কেন্দ্রীয় পাঠাগার | NameEn: Dinajpur Central Library | ধরন: Education | জেলা: দিনাজপুর | উপজেলা: দিনাজপুর সদর | ইউনিয়ন: চেহেলগাজী | গ্রাম: গোপালগঞ্জ",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p3_l2",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 3,
+      "lineNumber": 2,
+      "refCode": "PUB-1022",
+      "primaryName": "বীরগঞ্জ উপজেলা স্বাস্থ্য কমপ্লেক্স",
+      "primaryNameEn": "Birganj Health Complex",
+      "recordType": "Health Center",
+      "guardianOrOrg": "Health Center",
+      "district": "দিনাজপুর",
+      "upazila": "বীরগঞ্জ",
+      "union": "সুজালপুর",
+      "village": "মরিচা",
+      "rawText": "আইডি: PUB-1022 | নাম: বীরগঞ্জ উপজেলা স্বাস্থ্য কমপ্লেক্স | NameEn: Birganj Health Complex | ধরন: Health Center | জেলা: দিনাজপুর | উপজেলা: বীরগঞ্জ | ইউনিয়ন: সুজালপুর | গ্রাম: মরিচা",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p3_l3",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 3,
+      "lineNumber": 3,
+      "refCode": "PUB-1023",
+      "primaryName": "নীলফামারী জেলা নাগরিক সেবা কেন্দ্র",
+      "primaryNameEn": "Nilphamari Citizen Service Center",
+      "recordType": "Service Center",
+      "guardianOrOrg": "Service Center",
+      "district": "নীলফামারী",
+      "upazila": "নীলফামারী সদর",
+      "union": "ইটাখোলা",
+      "village": "কানিয়ালখাতা",
+      "rawText": "আইডি: PUB-1023 | নাম: নীলফামারী জেলা নাগরিক সেবা কেন্দ্র | NameEn: Nilphamari Citizen Service Center | ধরন: Service Center | জেলা: নীলফামারী | উপজেলা: নীলফামারী সদর | ইউনিয়ন: ইটাখোলা | গ্রাম: কানিয়ালখাতা",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p3_l4",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 3,
+      "lineNumber": 4,
+      "refCode": "PUB-1024",
+      "primaryName": "সৈয়দপুর রেলওয়ে ঐতিহ্য জাদুঘর",
+      "primaryNameEn": "Saidpur Railway Heritage Center",
+      "recordType": "Culture",
+      "guardianOrOrg": "Culture",
+      "district": "নীলফামারী",
+      "upazila": "সৈয়দপুর",
+      "union": "কাশিরাম বেলপুকুর",
+      "village": "বেলপুকুর",
+      "rawText": "আইডি: PUB-1024 | নাম: সৈয়দপুর রেলওয়ে ঐতিহ্য জাদুঘর | NameEn: Saidpur Railway Heritage Center | ধরন: Culture | জেলা: নীলফামারী | উপজেলা: সৈয়দপুর | ইউনিয়ন: কাশিরাম বেলপুকুর | গ্রাম: বেলপুকুর",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    },
+    {
+      "id": "pdf_sample_public_2026_p3_l5",
+      "pdfId": "pdf_sample_public_2026",
+      "pdfTitle": "Public Institutional Directory 2026 (Sample Archive)",
+      "pdfFileName": "Public_Directory_2026.pdf",
+      "pageNumber": 3,
+      "lineNumber": 5,
+      "refCode": "PUB-1025",
+      "primaryName": "রংপুর বিভাগীয় বিজ্ঞান গ্রন্থাগার",
+      "primaryNameEn": "Rangpur Divisional Science Library",
+      "recordType": "Education",
+      "guardianOrOrg": "Education",
+      "district": "রংপুর",
+      "upazila": "রংপুর সদর",
+      "union": "সদ্যপুস্কুরিণী",
+      "village": "পালিচড়া",
+      "rawText": "আইডি: PUB-1025 | নাম: রংপুর বিভাগীয় বিজ্ঞান গ্রন্থাগার | NameEn: Rangpur Divisional Science Library | ধরন: Education | জেলা: রংপুর | উপজেলা: রংপুর সদর | ইউনিয়ন: সদ্যপুস্কুরিণী | গ্রাম: পালিচড়া",
+      "verificationStatus": "verified",
+      "visibility": "public"
+    }
+  ],
+  "invertedIndex": {
+    "momin": [
+      0
+    ],
+    "pdf": [
+      0
+    ],
+    "search": [
+      0
+    ],
+    "sample": [
+      0
+    ],
+    "public": [
+      0,
+      1,
+      8,
+      10,
+      18,
+      19
+    ],
+    "institutional": [
+      0
+    ],
+    "directory": [
+      0
+    ],
+    "non-pii": [
+      0
+    ],
+    "archiv": [
+      0
+    ],
+    "p1-l1": [
+      0
+    ],
+    "archive": [
+      0
+    ],
+    "mom": [
+      0
+    ],
+    "momi": [
+      0
+    ],
+    "sea": [
+      0
+    ],
+    "sear": [
+      0
+    ],
+    "searc": [
+      0
+    ],
+    "sam": [
+      0
+    ],
+    "samp": [
+      0
+    ],
+    "sampl": [
+      0
+    ],
+    "pub": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "publ": [
+      0,
+      1,
+      8,
+      10,
+      18,
+      19
+    ],
+    "publi": [
+      0,
+      1,
+      8,
+      10,
+      18,
+      19
+    ],
+    "ins": [
+      0
+    ],
+    "inst": [
+      0
+    ],
+    "insti": [
+      0
+    ],
+    "dir": [
+      0
+    ],
+    "dire": [
+      0
+    ],
+    "direc": [
+      0
+    ],
+    "non": [
+      0
+    ],
+    "non-": [
+      0
+    ],
+    "non-p": [
+      0
+    ],
+    "arc": [
+      0
+    ],
+    "arch": [
+      0
+    ],
+    "archi": [
+      0
+    ],
+    "p1-": [
+      0
+    ],
+    "p1-l": [
+      0
+    ],
+    "পঞ্চগড়": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "সদর": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      13,
+      18,
+      19,
+      21,
+      23,
+      25
+    ],
+    "উপজেলা": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "পরিষদ": [
+      1,
+      8,
+      16,
+      18
+    ],
+    "কার্যালয়": [
+      1,
+      8,
+      18
+    ],
+    "panchagarh": [
+      1,
+      3,
+      18
+    ],
+    "sadar": [
+      1,
+      18
+    ],
+    "upazila": [
+      1,
+      6,
+      13,
+      16,
+      18
+    ],
+    "office": [
+      1,
+      8,
+      10,
+      13,
+      18,
+      19
+    ],
+    "pub-1001": [
+      1
+    ],
+    "হাড়িভাসা": [
+      1,
+      2,
+      18
+    ],
+    "বাজার": [
+      1,
+      10,
+      13,
+      18
+    ],
+    "আইডি": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "নাম": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "nameen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "ধরন": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "জেলা": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "ইউনিয়ন": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "গ্রাম": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "পঞ্": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "পঞ্চ": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "পঞ্চগ": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "উপজ": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "উপজে": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "উপজেল": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "পরি": [
+      1,
+      8,
+      16,
+      18
+    ],
+    "পরিষ": [
+      1,
+      8,
+      16,
+      18
+    ],
+    "কার": [
+      1,
+      8,
+      18
+    ],
+    "কার্": [
+      1,
+      8,
+      18
+    ],
+    "কার্য": [
+      1,
+      8,
+      18
+    ],
+    "pan": [
+      1,
+      3,
+      18
+    ],
+    "panc": [
+      1,
+      3,
+      18
+    ],
+    "panch": [
+      1,
+      3,
+      18
+    ],
+    "sad": [
+      1,
+      18
+    ],
+    "sada": [
+      1,
+      18
+    ],
+    "upa": [
+      1,
+      6,
+      13,
+      16,
+      18
+    ],
+    "upaz": [
+      1,
+      6,
+      13,
+      16,
+      18
+    ],
+    "upazi": [
+      1,
+      6,
+      13,
+      16,
+      18
+    ],
+    "off": [
+      1,
+      8,
+      10,
+      13,
+      18,
+      19
+    ],
+    "offi": [
+      1,
+      8,
+      10,
+      13,
+      18,
+      19
+    ],
+    "offic": [
+      1,
+      8,
+      10,
+      13,
+      18,
+      19
+    ],
+    "pub-": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "pub-1": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "হাড": [
+      1,
+      2,
+      18
+    ],
+    "হাড়": [
+      1,
+      2,
+      18
+    ],
+    "হাড়ি": [
+      1,
+      2,
+      18
+    ],
+    "বাজ": [
+      1,
+      10,
+      13,
+      18
+    ],
+    "বাজা": [
+      1,
+      10,
+      13,
+      18
+    ],
+    "আইড": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "nam": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "name": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "namee": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "জেল": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "ইউন": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "ইউনি": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "ইউনিয": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "গ্র": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "গ্রা": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "তথ্য": [
+      2,
+      5,
+      10,
+      19
+    ],
+    "সেবা": [
+      2,
+      23
+    ],
+    "কেন্দ্র": [
+      2,
+      5,
+      10,
+      17,
+      20,
+      23
+    ],
+    "haribhasa": [
+      2
+    ],
+    "union": [
+      2,
+      8,
+      12,
+      17
+    ],
+    "digital": [
+      2,
+      12
+    ],
+    "center": [
+      2,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      14,
+      17,
+      20,
+      22,
+      23,
+      24
+    ],
+    "pub-1002": [
+      2
+    ],
+    "service": [
+      2,
+      11,
+      12,
+      23
+    ],
+    "ঘাগড়া": [
+      2
+    ],
+    "তথ্": [
+      2,
+      5,
+      10,
+      19
+    ],
+    "সেব": [
+      2,
+      23
+    ],
+    "কেন": [
+      2,
+      5,
+      10,
+      17,
+      20,
+      21,
+      23
+    ],
+    "কেন্": [
+      2,
+      5,
+      10,
+      17,
+      20,
+      21,
+      23
+    ],
+    "কেন্দ": [
+      2,
+      5,
+      10,
+      17,
+      20,
+      21,
+      23
+    ],
+    "har": [
+      2
+    ],
+    "hari": [
+      2
+    ],
+    "harib": [
+      2
+    ],
+    "uni": [
+      2,
+      8,
+      12,
+      17
+    ],
+    "unio": [
+      2,
+      8,
+      12,
+      17
+    ],
+    "dig": [
+      2,
+      12
+    ],
+    "digi": [
+      2,
+      12
+    ],
+    "digit": [
+      2,
+      12
+    ],
+    "cen": [
+      2,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      14,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "cent": [
+      2,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      14,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "cente": [
+      2,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12,
+      14,
+      17,
+      20,
+      22,
+      23,
+      24
+    ],
+    "ser": [
+      2,
+      11,
+      12,
+      23
+    ],
+    "serv": [
+      2,
+      11,
+      12,
+      23
+    ],
+    "servi": [
+      2,
+      11,
+      12,
+      23
+    ],
+    "ঘাগ": [
+      2
+    ],
+    "ঘাগড": [
+      2
+    ],
+    "ঘাগড়": [
+      2
+    ],
+    "সরকারি": [
+      3,
+      15
+    ],
+    "উচ্চ": [
+      3
+    ],
+    "বিদ্যালয়": [
+      3,
+      7,
+      15
+    ],
+    "গ্রন্থাগার": [
+      3,
+      25
+    ],
+    "govt": [
+      3
+    ],
+    "high": [
+      3,
+      7
+    ],
+    "school": [
+      3,
+      7,
+      15
+    ],
+    "library": [
+      3,
+      9,
+      16,
+      21,
+      25
+    ],
+    "pub-1003": [
+      3
+    ],
+    "education": [
+      3,
+      7,
+      9,
+      15,
+      16,
+      21,
+      25
+    ],
+    "পৌরসভা": [
+      3
+    ],
+    "ধাক্কামারা": [
+      3
+    ],
+    "সরক": [
+      3,
+      15
+    ],
+    "সরকা": [
+      3,
+      15
+    ],
+    "সরকার": [
+      3,
+      15
+    ],
+    "উচ্": [
+      3
+    ],
+    "বিদ": [
+      3,
+      7,
+      15
+    ],
+    "বিদ্": [
+      3,
+      7,
+      15
+    ],
+    "বিদ্য": [
+      3,
+      7,
+      15
+    ],
+    "গ্রন": [
+      3,
+      25
+    ],
+    "গ্রন্": [
+      3,
+      25
+    ],
+    "gov": [
+      3
+    ],
+    "hig": [
+      3,
+      7
+    ],
+    "sch": [
+      3,
+      7,
+      15
+    ],
+    "scho": [
+      3,
+      7,
+      15
+    ],
+    "schoo": [
+      3,
+      7,
+      15
+    ],
+    "lib": [
+      3,
+      9,
+      16,
+      21,
+      25
+    ],
+    "libr": [
+      3,
+      9,
+      16,
+      21,
+      25
+    ],
+    "libra": [
+      3,
+      9,
+      16,
+      21,
+      25
+    ],
+    "edu": [
+      3,
+      7,
+      9,
+      15,
+      16,
+      21,
+      25
+    ],
+    "educ": [
+      3,
+      7,
+      9,
+      15,
+      16,
+      21,
+      25
+    ],
+    "educa": [
+      3,
+      7,
+      9,
+      15,
+      16,
+      21,
+      25
+    ],
+    "পৌর": [
+      3
+    ],
+    "পৌরস": [
+      3
+    ],
+    "পৌরসভ": [
+      3
+    ],
+    "ধাক": [
+      3
+    ],
+    "ধাক্": [
+      3
+    ],
+    "ধাক্ক": [
+      3
+    ],
+    "কামাত": [
+      4
+    ],
+    "কাজলদিঘী": [
+      4
+    ],
+    "কমিউনিটি": [
+      4,
+      9,
+      14
+    ],
+    "ক্লিনিক": [
+      4,
+      14
+    ],
+    "kamat": [
+      4
+    ],
+    "kajoldighi": [
+      4
+    ],
+    "community": [
+      4,
+      9,
+      14
+    ],
+    "clinic": [
+      4,
+      14
+    ],
+    "pub-1004": [
+      4
+    ],
+    "health": [
+      4,
+      6,
+      14,
+      17,
+      22
+    ],
+    "কুচিয়ামোড়": [
+      4
+    ],
+    "কাম": [
+      4
+    ],
+    "কামা": [
+      4
+    ],
+    "কাজ": [
+      4
+    ],
+    "কাজল": [
+      4
+    ],
+    "কাজলদ": [
+      4
+    ],
+    "কমি": [
+      4,
+      9,
+      14
+    ],
+    "কমিউ": [
+      4,
+      9,
+      14
+    ],
+    "কমিউন": [
+      4,
+      9,
+      14
+    ],
+    "ক্ল": [
+      4,
+      14
+    ],
+    "ক্লি": [
+      4,
+      14
+    ],
+    "ক্লিন": [
+      4,
+      14
+    ],
+    "kam": [
+      4
+    ],
+    "kama": [
+      4
+    ],
+    "kaj": [
+      4
+    ],
+    "kajo": [
+      4
+    ],
+    "kajol": [
+      4
+    ],
+    "com": [
+      4,
+      6,
+      9,
+      14,
+      22
+    ],
+    "comm": [
+      4,
+      9,
+      14
+    ],
+    "commu": [
+      4,
+      9,
+      14
+    ],
+    "cli": [
+      4,
+      14
+    ],
+    "clin": [
+      4,
+      14
+    ],
+    "clini": [
+      4,
+      14
+    ],
+    "hea": [
+      4,
+      6,
+      14,
+      17,
+      22
+    ],
+    "heal": [
+      4,
+      6,
+      14,
+      17,
+      22
+    ],
+    "healt": [
+      4,
+      6,
+      14,
+      17,
+      22
+    ],
+    "কুচ": [
+      4
+    ],
+    "কুচি": [
+      4
+    ],
+    "কুচিয": [
+      4
+    ],
+    "চাকলাহাট": [
+      5
+    ],
+    "কৃষি": [
+      5,
+      13,
+      20
+    ],
+    "chaklahat": [
+      5
+    ],
+    "agriculture": [
+      5,
+      13,
+      20
+    ],
+    "info": [
+      5,
+      10,
+      19
+    ],
+    "pub-1005": [
+      5
+    ],
+    "রত্নীবাড়ি": [
+      5
+    ],
+    "চাক": [
+      5
+    ],
+    "চাকল": [
+      5
+    ],
+    "চাকলা": [
+      5
+    ],
+    "কৃষ": [
+      5,
+      13,
+      20
+    ],
+    "cha": [
+      5
+    ],
+    "chak": [
+      5
+    ],
+    "chakl": [
+      5
+    ],
+    "agr": [
+      5,
+      13,
+      20
+    ],
+    "agri": [
+      5,
+      13,
+      20
+    ],
+    "agric": [
+      5,
+      13,
+      20
+    ],
+    "inf": [
+      5,
+      10,
+      19
+    ],
+    "রত্": [
+      5
+    ],
+    "রত্ন": [
+      5
+    ],
+    "রত্নী": [
+      5
+    ],
+    "বোদা": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "স্বাস্থ্য": [
+      6,
+      17,
+      22
+    ],
+    "কমপ্লেক্স": [
+      6,
+      22
+    ],
+    "boda": [
+      6
+    ],
+    "complex": [
+      6,
+      22
+    ],
+    "pub-1006": [
+      6
+    ],
+    "বড়বিলা": [
+      6,
+      7
+    ],
+    "বোদ": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "স্ব": [
+      6,
+      17,
+      22
+    ],
+    "স্বা": [
+      6,
+      17,
+      22
+    ],
+    "স্বাস": [
+      6,
+      17,
+      22
+    ],
+    "কমপ": [
+      6,
+      22
+    ],
+    "কমপ্": [
+      6,
+      22
+    ],
+    "কমপ্ল": [
+      6,
+      22
+    ],
+    "bod": [
+      6
+    ],
+    "comp": [
+      6,
+      22
+    ],
+    "compl": [
+      6,
+      22
+    ],
+    "বড়": [
+      6,
+      7
+    ],
+    "বড়ব": [
+      6,
+      7
+    ],
+    "বড়বি": [
+      6,
+      7
+    ],
+    "মাধ্যমিক": [
+      7
+    ],
+    "borobila": [
+      7
+    ],
+    "pub-1007": [
+      7
+    ],
+    "বরবিলা": [
+      7
+    ],
+    "মাধ": [
+      7
+    ],
+    "মাধ্": [
+      7
+    ],
+    "মাধ্য": [
+      7
+    ],
+    "bor": [
+      7
+    ],
+    "boro": [
+      7
+    ],
+    "borob": [
+      7
+    ],
+    "বরব": [
+      7
+    ],
+    "বরবি": [
+      7
+    ],
+    "বরবিল": [
+      7
+    ],
+    "ময়দানদিঘী": [
+      8
+    ],
+    "moydandighi": [
+      8
+    ],
+    "parishad": [
+      8
+    ],
+    "pub-1008": [
+      8
+    ],
+    "ময়": [
+      8
+    ],
+    "ময়দ": [
+      8
+    ],
+    "ময়দা": [
+      8
+    ],
+    "moy": [
+      8
+    ],
+    "moyd": [
+      8
+    ],
+    "moyda": [
+      8
+    ],
+    "par": [
+      8
+    ],
+    "pari": [
+      8
+    ],
+    "paris": [
+      8
+    ],
+    "পাচপীর": [
+      9
+    ],
+    "পাঠাগার": [
+      9,
+      16,
+      21
+    ],
+    "pachpir": [
+      9
+    ],
+    "pub-1009": [
+      9
+    ],
+    "বাকপুর": [
+      9
+    ],
+    "পাচ": [
+      9
+    ],
+    "পাচপ": [
+      9
+    ],
+    "পাচপী": [
+      9
+    ],
+    "পাঠ": [
+      9,
+      16,
+      21
+    ],
+    "পাঠা": [
+      9,
+      16,
+      21
+    ],
+    "পাঠাগ": [
+      9,
+      16,
+      21
+    ],
+    "pac": [
+      9
+    ],
+    "pach": [
+      9
+    ],
+    "pachp": [
+      9
+    ],
+    "বাক": [
+      9
+    ],
+    "বাকপ": [
+      9
+    ],
+    "বাকপু": [
+      9
+    ],
+    "তেতুলিয়া": [
+      10,
+      11,
+      12
+    ],
+    "পর্যটন": [
+      10
+    ],
+    "tetulia": [
+      10
+    ],
+    "tourist": [
+      10
+    ],
+    "pub-1010": [
+      10
+    ],
+    "তেত": [
+      10,
+      11,
+      12
+    ],
+    "তেতু": [
+      10,
+      11,
+      12
+    ],
+    "তেতুল": [
+      10,
+      11,
+      12
+    ],
+    "পর্": [
+      10
+    ],
+    "পর্য": [
+      10
+    ],
+    "পর্যট": [
+      10
+    ],
+    "tet": [
+      10
+    ],
+    "tetu": [
+      10
+    ],
+    "tetul": [
+      10
+    ],
+    "tou": [
+      10
+    ],
+    "tour": [
+      10
+    ],
+    "touri": [
+      10
+    ],
+    "বাংলাবান্ধা": [
+      11
+    ],
+    "স্থলবন্দর": [
+      11
+    ],
+    "সহায়তা": [
+      11,
+      20
+    ],
+    "ডেস্ক": [
+      11
+    ],
+    "banglabandha": [
+      11
+    ],
+    "land": [
+      11
+    ],
+    "port": [
+      11
+    ],
+    "help": [
+      11,
+      20
+    ],
+    "desk": [
+      11
+    ],
+    "pub-1011": [
+      11
+    ],
+    "বাং": [
+      11
+    ],
+    "বাংল": [
+      11
+    ],
+    "বাংলা": [
+      11
+    ],
+    "স্থ": [
+      11
+    ],
+    "স্থল": [
+      11
+    ],
+    "স্থলব": [
+      11
+    ],
+    "সহা": [
+      11,
+      20
+    ],
+    "সহায": [
+      11,
+      20
+    ],
+    "সহায়": [
+      11,
+      20
+    ],
+    "ডেস": [
+      11
+    ],
+    "ডেস্": [
+      11
+    ],
+    "ban": [
+      11
+    ],
+    "bang": [
+      11
+    ],
+    "bangl": [
+      11
+    ],
+    "lan": [
+      11
+    ],
+    "por": [
+      11
+    ],
+    "hel": [
+      11,
+      20
+    ],
+    "des": [
+      11
+    ],
+    "তিরনইহাট": [
+      12
+    ],
+    "ডিজিটাল": [
+      12
+    ],
+    "সেন্টার": [
+      12
+    ],
+    "tirnoihat": [
+      12
+    ],
+    "pub-1012": [
+      12
+    ],
+    "শালবাহান": [
+      12
+    ],
+    "তির": [
+      12
+    ],
+    "তিরন": [
+      12
+    ],
+    "তিরনই": [
+      12
+    ],
+    "ডিজ": [
+      12
+    ],
+    "ডিজি": [
+      12
+    ],
+    "ডিজিট": [
+      12
+    ],
+    "সেন": [
+      12
+    ],
+    "সেন্": [
+      12
+    ],
+    "সেন্ট": [
+      12
+    ],
+    "tir": [
+      12
+    ],
+    "tirn": [
+      12
+    ],
+    "tirno": [
+      12
+    ],
+    "শাল": [
+      12
+    ],
+    "শালব": [
+      12
+    ],
+    "শালবা": [
+      12
+    ],
+    "দেবীগঞ্জ": [
+      13,
+      14,
+      15
+    ],
+    "অফিস": [
+      13,
+      19
+    ],
+    "debiganj": [
+      13
+    ],
+    "pub-1013": [
+      13
+    ],
+    "দেব": [
+      13,
+      14,
+      15
+    ],
+    "দেবী": [
+      13,
+      14,
+      15
+    ],
+    "দেবীগ": [
+      13,
+      14,
+      15
+    ],
+    "অফি": [
+      13,
+      19
+    ],
+    "deb": [
+      13
+    ],
+    "debi": [
+      13
+    ],
+    "debig": [
+      13
+    ],
+    "সুন্দরদিঘী": [
+      14
+    ],
+    "sundardighi": [
+      14
+    ],
+    "pub-1014": [
+      14
+    ],
+    "বালাপাড়া": [
+      14
+    ],
+    "সুন": [
+      14
+    ],
+    "সুন্": [
+      14
+    ],
+    "সুন্দ": [
+      14
+    ],
+    "sun": [
+      14
+    ],
+    "sund": [
+      14
+    ],
+    "sunda": [
+      14
+    ],
+    "বাল": [
+      14,
+      20
+    ],
+    "বালা": [
+      14
+    ],
+    "বালাপ": [
+      14
+    ],
+    "চিলাহাটি": [
+      15
+    ],
+    "প্রাথমিক": [
+      15
+    ],
+    "chilahati": [
+      15
+    ],
+    "primary": [
+      15
+    ],
+    "pub-1015": [
+      15
+    ],
+    "ভাউলাগঞ্জ": [
+      15
+    ],
+    "চিল": [
+      15
+    ],
+    "চিলা": [
+      15
+    ],
+    "চিলাহ": [
+      15
+    ],
+    "প্র": [
+      15
+    ],
+    "প্রা": [
+      15
+    ],
+    "প্রাথ": [
+      15
+    ],
+    "chi": [
+      15
+    ],
+    "chil": [
+      15
+    ],
+    "chila": [
+      15
+    ],
+    "pri": [
+      15
+    ],
+    "prim": [
+      15
+    ],
+    "prima": [
+      15
+    ],
+    "ভাউ": [
+      15
+    ],
+    "ভাউল": [
+      15
+    ],
+    "ভাউলা": [
+      15
+    ],
+    "আটোয়ারী": [
+      16,
+      17
+    ],
+    "atwari": [
+      16
+    ],
+    "pub-1016": [
+      16
+    ],
+    "মির্জাপুর": [
+      16
+    ],
+    "আটো": [
+      16,
+      17
+    ],
+    "আটোয": [
+      16,
+      17
+    ],
+    "আটোয়": [
+      16,
+      17
+    ],
+    "atw": [
+      16
+    ],
+    "atwa": [
+      16
+    ],
+    "atwar": [
+      16
+    ],
+    "মির": [
+      16
+    ],
+    "মির্": [
+      16
+    ],
+    "মির্জ": [
+      16
+    ],
+    "তোড়িয়া": [
+      17
+    ],
+    "toria": [
+      17
+    ],
+    "pub-1017": [
+      17
+    ],
+    "দামোর": [
+      17
+    ],
+    "তোড": [
+      17
+    ],
+    "তোড়": [
+      17
+    ],
+    "তোড়ি": [
+      17
+    ],
+    "tor": [
+      17
+    ],
+    "tori": [
+      17
+    ],
+    "দাম": [
+      17
+    ],
+    "দামো": [
+      17
+    ],
+    "pub-1018": [
+      18
+    ],
+    "ঠাকুরগাও": [
+      19,
+      20
+    ],
+    "thakurgaon": [
+      19
+    ],
+    "district": [
+      19
+    ],
+    "pub-1019": [
+      19
+    ],
+    "রহিমানপুর": [
+      19
+    ],
+    "ঠাক": [
+      19,
+      20
+    ],
+    "ঠাকু": [
+      19,
+      20
+    ],
+    "ঠাকুর": [
+      19,
+      20
+    ],
+    "tha": [
+      19
+    ],
+    "thak": [
+      19
+    ],
+    "thaku": [
+      19
+    ],
+    "dis": [
+      19
+    ],
+    "dist": [
+      19
+    ],
+    "distr": [
+      19
+    ],
+    "রহি": [
+      19
+    ],
+    "রহিম": [
+      19
+    ],
+    "রহিমা": [
+      19
+    ],
+    "বালিয়াডাঙ্গী": [
+      20
+    ],
+    "baliadangi": [
+      20
+    ],
+    "pub-1020": [
+      20
+    ],
+    "আমজানখোর": [
+      20
+    ],
+    "বালি": [
+      20
+    ],
+    "বালিয": [
+      20
+    ],
+    "bal": [
+      20
+    ],
+    "bali": [
+      20
+    ],
+    "balia": [
+      20
+    ],
+    "আমজ": [
+      20
+    ],
+    "আমজা": [
+      20
+    ],
+    "আমজান": [
+      20
+    ],
+    "দিনাজপুর": [
+      21,
+      22
+    ],
+    "কেন্দ্রীয়": [
+      21
+    ],
+    "dinajpur": [
+      21
+    ],
+    "central": [
+      21
+    ],
+    "pub-1021": [
+      21
+    ],
+    "চেহেলগাজী": [
+      21
+    ],
+    "গোপালগঞ্জ": [
+      21
+    ],
+    "দিন": [
+      21,
+      22
+    ],
+    "দিনা": [
+      21,
+      22
+    ],
+    "দিনাজ": [
+      21,
+      22
+    ],
+    "din": [
+      21
+    ],
+    "dina": [
+      21
+    ],
+    "dinaj": [
+      21
+    ],
+    "centr": [
+      21
+    ],
+    "চেহ": [
+      21
+    ],
+    "চেহে": [
+      21
+    ],
+    "চেহেল": [
+      21
+    ],
+    "গোপ": [
+      21
+    ],
+    "গোপা": [
+      21
+    ],
+    "গোপাল": [
+      21
+    ],
+    "বীরগঞ্জ": [
+      22
+    ],
+    "birganj": [
+      22
+    ],
+    "pub-1022": [
+      22
+    ],
+    "সুজালপুর": [
+      22
+    ],
+    "মরিচা": [
+      22
+    ],
+    "বীর": [
+      22
+    ],
+    "বীরগ": [
+      22
+    ],
+    "বীরগঞ": [
+      22
+    ],
+    "bir": [
+      22
+    ],
+    "birg": [
+      22
+    ],
+    "birga": [
+      22
+    ],
+    "সুজ": [
+      22
+    ],
+    "সুজা": [
+      22
+    ],
+    "সুজাল": [
+      22
+    ],
+    "মরি": [
+      22
+    ],
+    "মরিচ": [
+      22
+    ],
+    "নীলফামারী": [
+      23,
+      24
+    ],
+    "নাগরিক": [
+      23
+    ],
+    "nilphamari": [
+      23
+    ],
+    "citizen": [
+      23
+    ],
+    "pub-1023": [
+      23
+    ],
+    "ইটাখোলা": [
+      23
+    ],
+    "কানিয়ালখাতা": [
+      23
+    ],
+    "নীল": [
+      23,
+      24
+    ],
+    "নীলফ": [
+      23,
+      24
+    ],
+    "নীলফা": [
+      23,
+      24
+    ],
+    "নাগ": [
+      23
+    ],
+    "নাগর": [
+      23
+    ],
+    "নাগরি": [
+      23
+    ],
+    "nil": [
+      23
+    ],
+    "nilp": [
+      23
+    ],
+    "nilph": [
+      23
+    ],
+    "cit": [
+      23
+    ],
+    "citi": [
+      23
+    ],
+    "citiz": [
+      23
+    ],
+    "ইটা": [
+      23
+    ],
+    "ইটাখ": [
+      23
+    ],
+    "ইটাখো": [
+      23
+    ],
+    "কান": [
+      23
+    ],
+    "কানি": [
+      23
+    ],
+    "কানিয": [
+      23
+    ],
+    "সৈয়দপুর": [
+      24
+    ],
+    "রেলওয়ে": [
+      24
+    ],
+    "ঐতিহ্য": [
+      24
+    ],
+    "জাদুঘর": [
+      24
+    ],
+    "saidpur": [
+      24
+    ],
+    "railway": [
+      24
+    ],
+    "heritage": [
+      24
+    ],
+    "pub-1024": [
+      24
+    ],
+    "culture": [
+      24
+    ],
+    "কাশিরাম": [
+      24
+    ],
+    "বেলপুকুর": [
+      24
+    ],
+    "সৈয": [
+      24
+    ],
+    "সৈয়": [
+      24
+    ],
+    "সৈয়দ": [
+      24
+    ],
+    "রেল": [
+      24
+    ],
+    "রেলও": [
+      24
+    ],
+    "রেলওয": [
+      24
+    ],
+    "ঐতি": [
+      24
+    ],
+    "ঐতিহ": [
+      24
+    ],
+    "ঐতিহ্": [
+      24
+    ],
+    "জাদ": [
+      24
+    ],
+    "জাদু": [
+      24
+    ],
+    "জাদুঘ": [
+      24
+    ],
+    "sai": [
+      24
+    ],
+    "said": [
+      24
+    ],
+    "saidp": [
+      24
+    ],
+    "rai": [
+      24
+    ],
+    "rail": [
+      24
+    ],
+    "railw": [
+      24
+    ],
+    "her": [
+      24
+    ],
+    "heri": [
+      24
+    ],
+    "herit": [
+      24
+    ],
+    "cul": [
+      24
+    ],
+    "cult": [
+      24
+    ],
+    "cultu": [
+      24
+    ],
+    "কাশ": [
+      24
+    ],
+    "কাশি": [
+      24
+    ],
+    "কাশির": [
+      24
+    ],
+    "বেল": [
+      24
+    ],
+    "বেলপ": [
+      24
+    ],
+    "বেলপু": [
+      24
+    ],
+    "রংপুর": [
+      25
+    ],
+    "বিভাগীয়": [
+      25
+    ],
+    "বিজ্ঞান": [
+      25
+    ],
+    "rangpur": [
+      25
+    ],
+    "divisional": [
+      25
+    ],
+    "science": [
+      25
+    ],
+    "pub-1025": [
+      25
+    ],
+    "সদ্যপুস্কুরিণী": [
+      25
+    ],
+    "পালিচড়া": [
+      25
+    ],
+    "রংপ": [
+      25
+    ],
+    "রংপু": [
+      25
+    ],
+    "বিভ": [
+      25
+    ],
+    "বিভা": [
+      25
+    ],
+    "বিভাগ": [
+      25
+    ],
+    "বিজ": [
+      25
+    ],
+    "বিজ্": [
+      25
+    ],
+    "বিজ্ঞ": [
+      25
+    ],
+    "ran": [
+      25
+    ],
+    "rang": [
+      25
+    ],
+    "rangp": [
+      25
+    ],
+    "div": [
+      25
+    ],
+    "divi": [
+      25
+    ],
+    "divis": [
+      25
+    ],
+    "sci": [
+      25
+    ],
+    "scie": [
+      25
+    ],
+    "scien": [
+      25
+    ],
+    "সদ্": [
+      25
+    ],
+    "সদ্য": [
+      25
+    ],
+    "সদ্যপ": [
+      25
+    ],
+    "পাল": [
+      25
+    ],
+    "পালি": [
+      25
+    ],
+    "পালিচ": [
+      25
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MOMIN PDF SEARCH",
+  "description": "Database-free AI-powered PDF search platform with automatic geographic extraction, chunked PDF indexing, role-based access control, Android source, and cPanel PHP 8.2 deployment package.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
